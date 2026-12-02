@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>ورود | WORLD DOMINION</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;padding:20px;
+ display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(circle at top,#263b59,#101827 70%);
+ color:#f5f0e5;font-family:Tahoma,sans-serif
+}
+.card{
+ width:100%;max-width:410px;padding:28px 22px;
+ background:#18263a;border:1px solid #536078;
+ border-radius:17px;box-shadow:0 15px 40px #0005
+}
+h1{text-align:center;color:#dfbd70;font-size:26px;direction:ltr}
+h2{text-align:center;color:#e5ca91;font-size:19px}
+p{text-align:center;color:#aab8ca;font-size:12px;line-height:2}
+label{display:block;margin:19px 0 7px;font-size:13px}
+input{
+ width:100%;padding:14px;border-radius:8px;
+ border:1px solid #526078;background:#101827;
+ color:white;font-size:15px;outline:none
+}
+input:focus{border-color:#dfbd70}
+button{
+ width:100%;margin-top:24px;padding:15px;
+ border:0;border-radius:8px;background:#d7b76c;
+ color:#172033;font-size:16px;font-weight:bold
+}
+a{color:#e5c77e;text-decoration:none}
+.back{text-align:center;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>WORLD DOMINION</h1>
+<h2>ورود به حساب</h2>
+<p>به جهان سیاست و مدیریت کشورها خوش آمدید.</p>
+
+<form id="loginForm">
+<label for="username">نام کاربری</label>
+<input id="username" required autocomplete="username"
+ placeholder="نام کاربری">
+
+<label for="password">رمز عبور</label>
+<input id="password" type="password" required
+ autocomplete="current-password" placeholder="رمز عبور">
+
+<button type="submit">ورود به بازی</button>
+</form>
+
+<p id="message" aria-live="polite"></p>
+<div class="back"><a href="index.html">بازگشت به صفحه اصلی</a></div>
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ document.getElementById("message").textContent=
+ "سیستم ورود هنوز به سرور حساب‌های بازیکنان متصل نشده است.";
+});
+</script>
+</body>
+</html>
